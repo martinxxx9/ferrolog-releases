@@ -1,34 +1,44 @@
 # FerroLog
 
-Diario de entrenamiento de fuerza para Android diseñado para usarse con una sola mano en el gimnasio. Funciona **100 % sin conexión** y **sin necesidad de cuenta**.
+Diario de entrenamiento de fuerza para Android. Consulta cuánto levantaste la última vez, registra la serie con una mano y sigue entrenando aunque el gimnasio se quede sin cobertura.
 
-## Descarga (Android)
+**[Descargar la última APK](https://github.com/martinxxx9/ferrolog-releases/releases/latest)** · [Todas las versiones y cambios](https://github.com/martinxxx9/ferrolog-releases/releases)
 
-Descarga la última versión desde la sección de Releases:
+Android 8 o posterior con Android System WebView actualizado. Disponible en castellano, gallego e inglés. El registro funciona sin cuenta y sin conexión.
 
-👉 **[Descargar última versión (APK)](https://github.com/martinxxx9/ferrolog-releases/releases/latest)**
+## Instalar o actualizar
 
-> **Requisitos:** Android 8 o superior con *Android System WebView* actualizado.
+1. Abre la última versión y descarga el archivo `FerroLog-x.y.z.apk` de **Assets**.
+2. Ábrelo desde Descargas. Si Android lo solicita, permite la instalación desde esa aplicación. Puedes retirar el permiso después.
+3. Para actualizar, instala la nueva APK **encima de la anterior**. Si Android rechaza la actualización, conserva la instalación y exporta una copia JSON antes de hacer cambios.
 
-### Cómo instalar y actualizar
-1. Descarga el archivo `FerroLog-x.x.x.apk` en tu móvil Android.
-2. Ábrelo desde el navegador o la carpeta de Descargas. La primera vez Android te pedirá activar **"Permitir instalar aplicaciones desconocidas"** (es normal al instalar fuera de Google Play).
-3. Para actualizar cuando salga una nueva versión, **no desinstales la app**: instala el nuevo APK directamente encima para conservar tus rutinas e historial.
+## Tu primer entrenamiento
 
-## Qué incluye FerroLog
+1. En **Hoy**, empieza en blanco o elige una rutina. Desliza la semana para consultar otros días.
+2. Busca un ejercicio por su nombre en cualquiera de los tres idiomas. Toca el nombre para ver la guía o **+** para añadirlo.
+3. Introduce los valores y marca la serie. Toca el número para cambiar el tipo de serie. Si configuras un descanso, el contador arrancará al completar la serie o la ronda.
+4. Finaliza y guarda. Solo cuentan las series marcadas. Puedes guardar también la rutina para otro día.
+5. Pulsa **Repetir** en el historial para entrenar de nuevo con las series sin marcar. Toca un resultado anterior para reutilizarlo.
 
-- **Registro rápido sin conexión:** series de peso y repeticiones, peso corporal, lastre, asistidos, isométricos y cardio, con notas, calentamiento, drop sets, fallo, tempo, RPE y RIR.
-- **Descansos inteligentes:** temporizador por ejercicio con avisos nativos en Android, controles en vivo y vibración (empieza desactivado y solo arranca cuando eliges una duración).
-- **Biblioteca de 439 ejercicios:** con demostraciones visuales sin conexión, mapa anatómico interactivo, filtros por músculo/equipo, sustituciones y ejercicios personalizados.
-- **Herramientas de gimnasio:** calculadora 3D de discos y calentamiento, notas fijadas por máquina/gimnasio, sugerencias de sobrecarga progresiva y avisos de récord personal (PR).
-- **Progreso y medidas:** gráficas interactivas, 1RM estimado, volumen semanal, calendario, rachas, detección de estancamiento y seguimiento de peso y medidas corporales.
-- **Idiomas:** disponible en **castellano**, **gallego** e **inglés**, con búsqueda cruzada entre idiomas.
-- **Tus datos siempre contigo:** copia de seguridad y restauración local en JSON, exportación a CSV/PDF/PNG, compartir rutinas por código QR e importación desde Hevy/Strong/CSV.
+## Qué puedes hacer
 
+| En el gimnasio | En FerroLog |
+| --- | --- |
+| Planificar la semana | Asigna rutinas a días, agrupa ejercicios en superseries y guarda ajustes de máquinas por gimnasio. |
+| Adaptar la sesión | Consulta 439 ejercicios con guías locales, filtra por músculo y material o crea un ejercicio propio. |
+| Registrar una serie | Anota carga, repeticiones, asistencia, lastre, tiempo o distancia. Añade tempo, RPE o RIR cuando te interese. |
+| Preparar la siguiente | Calcula discos y calentamientos, controla el descanso desde Android o cambia de ejercicio si la máquina está ocupada. |
+| Revisar el progreso | Compara periodos, récords, 1RM estimado, volumen por músculo y medidas corporales. |
+| Compartir | Envía rutinas y planes por QR o código, genera informes PDF y comparte una sesión en PNG. |
 
+## Cambiar de móvil sin perder el historial
 
+**Antes de borrar datos o desinstalar**, exporta una copia JSON desde Ajustes y guárdala fuera del móvil en un lugar privado. El archivo queda sin cifrar. Restáuralo en el nuevo dispositivo y comprueba el historial y las rutinas antes de borrar el original. La restauración sustituye los datos locales.
 
+La cuenta es opcional. Si sincronizas y aparecen diferencias entre el móvil y la nube, revisa las opciones antes de elegir qué conservar. En la zona de peligro de Ajustes, borrar datos del dispositivo y eliminar la cuenta son acciones distintas.
 
+Para analizar series en una hoja de cálculo, exporta el historial en CSV. Para migrar desde Hevy o Strong, utiliza el importador. Conserva el JSON para recuperar el diario completo.
 
+## Sobre este repositorio
 
-
+Aquí se publican las APK de Android y las notas de cada versión. Para consultar las novedades de tu instalación, busca su número en [el historial de versiones](https://github.com/martinxxx9/ferrolog-releases/releases).
