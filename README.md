@@ -8,9 +8,11 @@ Android 8 o posterior con Android System WebView actualizado. Disponible en cast
 
 ## Instalar o actualizar
 
+**Si tienes la 1.1.0 o una versión anterior**, exporta una copia JSON desde Ajustes y comprueba que está guardada fuera de la app antes de desinstalar. La 1.1.1 cambia de firma y requiere desinstalar la versión antigua. Instala la nueva APK, restaura el JSON y comprueba el historial antes de borrar la copia.
+
 1. Abre la última versión y descarga el archivo `FerroLog-x.y.z.apk` de **Assets**.
 2. Ábrelo desde Descargas. Si Android lo solicita, permite la instalación desde esa aplicación. Puedes retirar el permiso después.
-3. Para actualizar, instala la nueva APK **encima de la anterior**. Si Android rechaza la actualización, conserva la instalación y exporta una copia JSON antes de hacer cambios.
+3. Para actualizar desde la 1.1.1 en adelante, instala la nueva APK **encima de la anterior**. Si Android rechaza la actualización, conserva la instalación y exporta una copia JSON antes de hacer cambios.
 
 ## Tu primer entrenamiento
 
