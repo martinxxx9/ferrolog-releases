@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="44" viewBox="0 0 276 44" role="img" aria-label="Descargar FerroLog 1.2.0 APK">
+  <rect width="276" height="44" rx="10" fill="#f56a2a"/>
+  <rect x="0.5" y="0.5" width="275" height="43" rx="9.5" fill="none" stroke="rgba(255,255,255,0.22)"/>
+  <g transform="translate(20, 12)" fill="none" stroke="#101010" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 3v11"/>
+    <path d="M5.5 9.5L10 14l4.5-4.5"/>
+    <path d="M3 17.5h14"/>
+  </g>
+  <text x="151" y="27" text-anchor="middle" fill="#101010" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.01em">Descargar FerroLog 1.2.0 APK</text>
+</svg>
